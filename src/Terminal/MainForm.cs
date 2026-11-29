@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.IO;
@@ -117,8 +117,16 @@ namespace Terminal
 		public MainForm()
 		{
 			InitializeComponent();
-			
-			_TextDataParser    = new TextDataParser();
+            
+            _PortDisconnect.Image    = Properties.Resources.disconnect;
+            _PortConnect.Image       = Properties.Resources.connect;
+            _PortsUpdate.Image       = Properties.Resources.refresh;
+            _SendTextMenuCopy.Image  = Properties.Resources.copy;
+            _SendTextMenuCut.Image   = Properties.Resources.cut;
+            _SendTextMenuPaste.Image = Properties.Resources.paste;
+            Icon                     = Properties.Resources.icon;
+            
+            _TextDataParser    = new TextDataParser();
 			_PipeCommandServer = new PipeServer(PipeServerCommandClose, PipeServerCommandOpen);
 		}
 		#endregion

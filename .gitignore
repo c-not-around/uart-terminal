@@ -1,4 +1,5 @@
 src/.vs
+src/Terminal/Terminal.csproj.user
 src/Terminal/.vs
 src/Terminal/bin
 src/Terminal/obj

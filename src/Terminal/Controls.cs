@@ -1,8 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Drawing;
 using System.IO;
 using System.Text;
+using System.ComponentModel;
+using System.Drawing;
 using System.Windows.Forms;
 
 
@@ -820,6 +821,7 @@ namespace Terminal
 		#endregion
 		
 		#region Properties
+		[DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
 		public Encoding Encoding
 		{
 			get => _Encoding;

@@ -1,4 +1,4 @@
-﻿namespace Terminal
+namespace Terminal
 {
     partial class MainForm
     {
@@ -97,7 +97,6 @@
 			// _PortDisconnect
 			// 
 			this._PortDisconnect.Enabled = false;
-			this._PortDisconnect.Image = global::Terminal.Properties.Resources.disconnect;
 			this._PortDisconnect.Location = new System.Drawing.Point(56, 201);
 			this._PortDisconnect.Name = "_PortDisconnect";
 			this._PortDisconnect.Size = new System.Drawing.Size(47, 23);
@@ -121,7 +120,6 @@
 			// 
 			// _PortConnect
 			// 
-			this._PortConnect.Image = global::Terminal.Properties.Resources.connect;
 			this._PortConnect.Location = new System.Drawing.Point(5, 201);
 			this._PortConnect.Name = "_PortConnect";
 			this._PortConnect.Size = new System.Drawing.Size(47, 23);
@@ -140,7 +138,6 @@
 			// 
 			// _PortsUpdate
 			// 
-			this._PortsUpdate.Image = global::Terminal.Properties.Resources.refresh;
 			this._PortsUpdate.Location = new System.Drawing.Point(79, 172);
 			this._PortsUpdate.Name = "_PortsUpdate";
 			this._PortsUpdate.Size = new System.Drawing.Size(24, 23);
@@ -313,7 +310,6 @@
 			// 
 			// _SendTextMenuCopy
 			// 
-			this._SendTextMenuCopy.Image = global::Terminal.Properties.Resources.copy;
 			this._SendTextMenuCopy.Name = "_SendTextMenuCopy";
 			this._SendTextMenuCopy.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.C)));
 			this._SendTextMenuCopy.Size = new System.Drawing.Size(166, 22);
@@ -322,7 +318,6 @@
 			// 
 			// _SendTextMenuCut
 			// 
-			this._SendTextMenuCut.Image = global::Terminal.Properties.Resources.cut;
 			this._SendTextMenuCut.Name = "_SendTextMenuCut";
 			this._SendTextMenuCut.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.X)));
 			this._SendTextMenuCut.Size = new System.Drawing.Size(166, 22);
@@ -331,7 +326,6 @@
 			// 
 			// _SendTextMenuPaste
 			// 
-			this._SendTextMenuPaste.Image = global::Terminal.Properties.Resources.paste;
 			this._SendTextMenuPaste.Name = "_SendTextMenuPaste";
 			this._SendTextMenuPaste.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.V)));
 			this._SendTextMenuPaste.Size = new System.Drawing.Size(166, 22);
@@ -445,7 +439,6 @@
 			this._HexView.BackColor = System.Drawing.Color.White;
 			this._HexView.Columns = 16;
 			this._HexView.ColumnsAutoSize = true;
-			this._HexView.Encoding = ((System.Text.Encoding)(resources.GetObject("_HexView.Encoding")));
 			this._HexView.Font = new System.Drawing.Font("Consolas", 10F);
 			this._HexView.Location = new System.Drawing.Point(120, 9);
 			this._HexView.Name = "_HexView";
@@ -485,7 +478,6 @@
 			this.Controls.Add(this._SendBox);
 			this.Controls.Add(this._SettingsBox);
 			this.Controls.Add(this._PortBox);
-			this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
 			this.MinimumSize = new System.Drawing.Size(578, 489);
 			this.Name = "MainForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
